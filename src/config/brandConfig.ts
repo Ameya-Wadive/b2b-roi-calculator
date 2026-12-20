@@ -23,11 +23,11 @@ export interface BrandConfig {
 }
 
 export const brandConfig: BrandConfig = {
-  companyName: 'Apex Growth Partners',
-  tagline: 'Interactive Revenue & Payback Estimator',
-  primaryColor: '#0F172A',
+  companyName: 'Rock The Rankings',
+  tagline: 'B2B SaaS SEO & Content ROI Estimator',
+  primaryColor: '#2EE59D',
   accentColor: '#059669',
   currencySymbol: '$',
-  ctaText: 'Book Your Custom Strategy Call',
-  ctaUrl: 'https://calendly.com',
+  ctaText: 'Free GEO Marketing Plan',
+  ctaUrl: 'https://rocktherankings.com',
 };
