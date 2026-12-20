@@ -23,11 +23,11 @@ export interface BrandConfig {
 }
 
 export const brandConfig: BrandConfig = {
-  companyName: 'Apex Growth Partners',
-  tagline: 'Interactive Revenue & Payback Estimator',
-  primaryColor: '#0F172A',
+  companyName: 'Understory',
+  tagline: 'B2B SaaS Paid Media & Allbound ROI Estimator',
+  primaryColor: '#00D26A',
   accentColor: '#059669',
   currencySymbol: '$',
-  ctaText: 'Book Your Custom Strategy Call',
-  ctaUrl: 'https://calendly.com',
+  ctaText: 'Book a Call',
+  ctaUrl: 'https://understoryagency.com',
 };
