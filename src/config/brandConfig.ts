@@ -23,11 +23,11 @@ export interface BrandConfig {
 }
 
 export const brandConfig: BrandConfig = {
-  companyName: 'Apex Growth Partners',
-  tagline: 'Interactive Revenue & Payback Estimator',
-  primaryColor: '#0F172A',
+  companyName: 'B2Linked',
+  tagline: 'LinkedIn Ads ROI & Payback Estimator',
+  primaryColor: '#0A66C2',
   accentColor: '#059669',
   currencySymbol: '$',
-  ctaText: 'Book Your Custom Strategy Call',
-  ctaUrl: 'https://calendly.com',
+  ctaText: 'Book a Discovery Call',
+  ctaUrl: 'https://b2linked.com',
 };
