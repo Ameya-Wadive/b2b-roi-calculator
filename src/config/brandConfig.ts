@@ -23,9 +23,9 @@ export interface BrandConfig {
 }
 
 export const brandConfig: BrandConfig = {
-  companyName: 'Apex Growth Partners',
-  tagline: 'Interactive Revenue & Payback Estimator',
-  primaryColor: '#0F172A',
+  companyName: 'frontBrick',
+  tagline: 'Outbound & Multichannel ROI Estimator',
+  primaryColor: '#C92A2A',
   accentColor: '#059669',
   currencySymbol: '$',
   ctaText: 'Book Your Custom Strategy Call',
