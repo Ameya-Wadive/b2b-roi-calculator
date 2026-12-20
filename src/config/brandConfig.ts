@@ -28,6 +28,6 @@ export const brandConfig: BrandConfig = {
   primaryColor: '#C92A2A',
   accentColor: '#059669',
   currencySymbol: '$',
-  ctaText: 'Book Your Custom Strategy Call',
-  ctaUrl: 'https://calendly.com',
+  ctaText: 'Book a Discovery Call',
+  ctaUrl: 'https://frontbrick.tech',
 };
